@@ -12,4 +12,8 @@ export default defineConfig({
     // nitro/vite builds from this
     server: { entry: "server" },
   },
+  // Override nitro preset for Vercel deployment (default is cloudflare)
+  nitro: {
+    preset: "vercel",
+  },
 });
